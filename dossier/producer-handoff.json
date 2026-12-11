@@ -1,0 +1,673 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "TISSUE-STRUCTURAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3",
+  "producer": "w82-p4-tissue-structural-multitissue",
+  "scope": "Registered multiscale adult structural microanatomy with six independently calibrated specimens. Two connected osteonal canal classes retain six cellular osteocyte lacunae. Oblique trabecular plates flank a cancellous marrow arch with retained hematopoietic stroma and a distinct sinusoidal blood compartment. The chondron has a chondrocyte, surrounding PCM and hyaline matrix. The myofilament pattern has two Z discs and a graded thick-filament A-region adjacent to I-regions. The triad inset registers to the sarcomere A/I junction, and the four-zone tendon insertion retains its tidemark between the fibrocartilage zones.",
+  "openScope": "Synthetic education and microscopy reconstruction with separate chart scales. Small display seams preserve separate tissue constituents. The bone canal terminal seals and finite vessel profiles mark the anatomical sample limits. The T-tubule is patent to its extracellular crop boundary and separate from both internal SR cisternae. The 56 whole chart field resolves coarse specimen occupancy. Exact 48 regional and refined native fields govern microanatomical picking. Exposed interstrut marrow is a tissue-occupied teaching dissection with retained native intact counterpart. Clinical interpretation, material calibration, and patient transfer are held.",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/selection.json",
+    "sha256": "f82baef6357f8a197936a37f7bd7bdff6aa47b8d1645ee8ceda5be453050eff3",
+    "bytes": 16837
+  },
+  "selectionSha256": "f82baef6357f8a197936a37f7bd7bdff6aa47b8d1645ee8ceda5be453050eff3",
+  "memberKey": "outputs/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.10d",
+  "primarySha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#haversian-volkmann-osteonal-neurovascular-lumen": {
+      "member": "outputs/sections/osteon-bridge-normal.json",
+      "sourceSha256": "0ef9a6af9a21a7ef44ae84632a63bcea2e7db20c0741cac1891e1548431791b8",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 752,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+        "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+        "bytes": 36820
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-geometry-and-routes.json",
+          "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4",
+          "bytes": 32472
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+          "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+          "bytes": 36820
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/descriptor-registration.json",
+          "sha256": "e2807a5af885a5aa580d8b42ba8b1cc82d61b7fbc4cc2bb6d381f7f491d493d0",
+          "bytes": 24246
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#trabecular-interstrut-marrow-sinusoid-cavity": {
+      "member": "outputs/sections/trabecular-arch-registered-marrow-interface.json",
+      "sourceSha256": "b75a16cb01b6e0cf503ee92b639d948e833c2bf5faf87f3d3a6d2e526f45e4d5",
+      "mode": "occupied-interface",
+      "genuineLumenTriangles": 4174,
+      "excludedBoundaryTriangles": 250,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+        "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+        "bytes": 36820
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-geometry-and-routes.json",
+          "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4",
+          "bytes": 32472
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+          "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+          "bytes": 36820
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/descriptor-registration.json",
+          "sha256": "e2807a5af885a5aa580d8b42ba8b1cc82d61b7fbc4cc2bb6d381f7f491d493d0",
+          "bytes": 24246
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/registered-marrow-occupancy-and-cut-receipt.json",
+          "sha256": "36c129fa88e83caa1bb133b0b6f0b4fe7ab842912fae750e971f27c207f200d4",
+          "bytes": 11725
+        }
+      ],
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "intactPrimarySha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e",
+      "intactTissueSection": "outputs/sections/trabecular-arch-intact-marrow-tissue.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#hematopoietic-marrow-and-stroma",
+      "intactTissueSourceSha256": "a7bfbe17bc5a9076f7661b62879df0a1bff541a33b966bbd29eb19f93b20d512",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-geometry-and-routes.json",
+        "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4",
+        "bytes": 32472
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/registered-marrow-occupancy-and-cut-receipt.json",
+        "sha256": "36c129fa88e83caa1bb133b0b6f0b4fe7ab842912fae750e971f27c207f200d4",
+        "bytes": 11725
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/registered-marrow-occupancy-and-cut-receipt.json",
+        "sha256": "36c129fa88e83caa1bb133b0b6f0b4fe7ab842912fae750e971f27c207f200d4",
+        "bytes": 11725
+      },
+      "qualifiedIntactTissueTriangles": 10450,
+      "radialDepth": [
+        0.07,
+        0.82
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#sarcoplasmic-reticulum-transverse-tubule-triad-lumen": {
+      "member": "outputs/sections/first-terminal-cisterna-transverse.json",
+      "sourceSha256": "d491ceffe6c301ecc2cbc1373e4ecec52bec5267db58140f505fbc9d20930042",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 21908,
+      "excludedBoundaryTriangles": 84,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+        "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+        "bytes": 36820
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-geometry-and-routes.json",
+          "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4",
+          "bytes": 32472
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+          "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d",
+          "bytes": 36820
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/descriptor-registration.json",
+          "sha256": "e2807a5af885a5aa580d8b42ba8b1cc82d61b7fbc4cc2bb6d381f7f491d493d0",
+          "bytes": 24246
+        }
+      ],
+      "independentConservativeCentroidCount": 21908,
+      "producerCentroidCount": 21913,
+      "separateRegisteredNativeMembraneCompartments": [
+        {
+          "member": "outputs/sections/t-tubule-normal-patent-transverse-route.json",
+          "sourceSha256": "eea7441fd69e2603e4e6d617e7550ed42d9a9cbafc59a30621bd3293242de290",
+          "trueLocalCentroids": 5098,
+          "pickIri": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#transverse-tubule-lumen"
+        },
+        {
+          "member": "outputs/sections/second-terminal-cisterna-transverse.json",
+          "sourceSha256": "f99124f3c16c96ded246e44c8692f4156ac24452f5004b975ff58b4d978ce636",
+          "trueLocalCentroids": 21913,
+          "pickIri": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3#second-terminal-cisterna-lumen"
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "transverse-osteon-and-trabecular-arch": {
+      "member": "outputs/diagnostics/transverse-osteon-and-trabecular-arch.json",
+      "sourceSha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e",
+      "exactPlaneABCD": [
+        0,
+        1,
+        0,
+        0.026
+      ],
+      "nativeTissueTriangles": 5852,
+      "reason": "Whole exact named plane and neutral native control. Use the matching identified regional resources to resolve the anatomical material."
+    },
+    "longitudinal-sarcomere-triad-and-enthesis-tidemark": {
+      "member": "outputs/diagnostics/longitudinal-sarcomere-triad-and-enthesis-tidemark.json",
+      "sourceSha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e",
+      "exactPlaneABCD": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "nativeTissueTriangles": 6214,
+      "reason": "Whole exact named plane and neutral native control. Use the matching identified regional resources to resolve the anatomical material."
+    },
+    "axial-chondron-lacunar-capsule": {
+      "member": "outputs/diagnostics/axial-chondron-lacunar-capsule.json",
+      "sourceSha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e",
+      "exactPlaneABCD": [
+        0,
+        1,
+        0,
+        0.225
+      ],
+      "nativeTissueTriangles": 5434,
+      "reason": "Whole exact named plane and neutral native control. Use the matching identified regional resources to resolve the anatomical material."
+    }
+  },
+  "reopenMatch": true,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/selection.json",
+      "sha256": "f82baef6357f8a197936a37f7bd7bdff6aa47b8d1645ee8ceda5be453050eff3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/strict/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.hmc",
+      "sha256": "a42b8f132a303b353e62ccbf4c4d13ae37ba77504114adbd4b92acbad94c39fd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.10d",
+      "sha256": "d09255366aa781c7d4234dbdbb91742d90d92be86455e9e75b24d7a4f3e54a9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.sdfb",
+      "sha256": "c57b5cc3cdbf0c561f5dba34e8417709963e743e06531350123cf54b2830777d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.hmc",
+      "sha256": "a42b8f132a303b353e62ccbf4c4d13ae37ba77504114adbd4b92acbad94c39fd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/element.q42",
+      "sha256": "e861ed7d13c3672f327e44c3fafc655321dcd9b710cbfd128d41f4f53bf12736"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.q42",
+      "sha256": "4f1e0c8e0a9cfa584d0031cb15b647f9acc896e393e975cc15b3c4a543bb1674"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/preview/front-view-assumed.png",
+      "sha256": "0a634a570d4d5bff9502870347546215cd3737fb68b36c6f79bf77206202eb0f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/preview/side-view-assumed.png",
+      "sha256": "3c57a17b88bd391c2d884eff0517692bd7dad34bfcb66d55991a94766d7e771a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/preview/three-quarter-view-assumed.png",
+      "sha256": "b008e630b724d9dfd372bb0500ce9f90868372a5a7e0fd60c646e683c3972af5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-geometry-and-routes.json",
+      "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/physical-centroid-replay.json",
+      "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/cuts-c/descriptor-registration.json",
+      "sha256": "e2807a5af885a5aa580d8b42ba8b1cc82d61b7fbc4cc2bb6d381f7f491d493d0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/native-rig-readback.json",
+      "sha256": "e6fbfb548fd1e6cc1722accfe1a79c7f9685d863e65e10e64370a0caf3551fad"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/registered-marrow-occupancy-and-cut-receipt.json",
+      "sha256": "36c129fa88e83caa1bb133b0b6f0b4fe7ab842912fae750e971f27c207f200d4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/native-regional-history.json",
+      "sha256": "7f8daaf1eda0f4bb356a41b8d9c0bff38cf1af6e98e41f99a7f2662f3352c1e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/native-semantic-replay.json",
+      "sha256": "3b09bd7a31159cbf0d19f4c595c55c9f2e6689c26139b2aa402026717e27fd00"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/strict-member-readback.json",
+      "sha256": "49eef4370ac1f8d4ec5536e6a6da13fecb3fb7de4b89a7e59eae2063f200dfd0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/native-output-verification.json",
+      "sha256": "64fb97ef86207fd5ae7e90bd6d242395a872f76b153232338fbcd9d5b68d341c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/native-model-validation.json",
+      "sha256": "fe29a96f470b6b18da7bdcab1ea86d09ffa5cbd9f2c85763625199f250160041"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/preview/review-receipt.json",
+      "sha256": "ca6d0a1083d4832490283b46c93113a3edb0936a00af3378cda69a0bff5cc495"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/chondron-pericellular-half.10d",
+      "sha256": "58b9f39bafe67f863a03ac2a32a695f31358f7c03686d0d7c4f3036160b35769"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/chondron-pericellular-half.png",
+      "sha256": "39aadc468e0f25bd137d7425476e0c941c91dc0a14c735d0324ba9556f9ca5a0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/fibrocartilaginous-four-zone-tidemark.10d",
+      "sha256": "7b50ae42bbfd2de18bac4a52022f6dc58c4cde10870083530dedc15d4d07d352"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/fibrocartilaginous-four-zone-tidemark.png",
+      "sha256": "88143c48df1d689ce3bc8d4e32c41a690d1fca3077999271707bd5699cc62692"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/longitudinal-osteon-canal-half.10d",
+      "sha256": "a9ed208605d0109393856fac256586fe90c63c71833fb69ca01336dcd2d35d0f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/longitudinal-osteon-canal-half.png",
+      "sha256": "2447e382bdcb3e3b300d829243657fb4c36ec77379ea9c06b7812202e856d0be"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/oblique-osteonal-lamellae.10d",
+      "sha256": "143b7d8ee186a993b7081050fa335cd139497968301971c60ea0f7df5e8506ca"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/oblique-osteonal-lamellae.png",
+      "sha256": "aff720876f19edd2a75f9d768cc15971895ec8026d8219b4e0ccf1109eafb340"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/sarcomere-myofilament-architecture.10d",
+      "sha256": "0febd2ac0896327bbd2445e74af9ca084cb0b16b0f45d1263e0a714e3d332e54"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/sarcomere-myofilament-architecture.png",
+      "sha256": "c00489a5a74c302c8ccbc9df804f7bebda819d8fcf6b2ce8784cc60db89a07ba"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/trabecular-marrow-half.10d",
+      "sha256": "7ffcd0c127f612804fc4cb01f73368e73d65b23fff1c040ee3d7a55cbaef2811"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/trabecular-marrow-half.png",
+      "sha256": "74689d91a29261e1a2bfb92bf34fe24b396ebf39c3802011d1e7fcf5d481d450"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/transverse-osteonal-lamellae.10d",
+      "sha256": "e2c83481ab24b0dd5978cd41bf1c9fb9b26e74b248815f6efb26ed25a1716373"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/transverse-osteonal-lamellae.png",
+      "sha256": "58b315f69453c2ae7a3b7867e290770dd9ca0dccddb4e7efb6a5c5f290efc454"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/triad-membrane-half.10d",
+      "sha256": "73fdf41d3e7642730a7d5252be5136ea99a434548238e49fee945f84f413558e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/views/triad-membrane-half.png",
+      "sha256": "d5698375919bb5003bfc7e77e4dafb21be4e4adcec790a63f3e98bb42494d1c2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/cancellous-trabecular-marrow.10d",
+      "sha256": "648e799c6ce9fdb703c08b908e86f7b789ade7c173edacb35f5a866790e2d9b1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/cancellous-trabecular-marrow.png",
+      "sha256": "811fc4ef97a77af49c88bbc3a6d30a778304900177f5edbfdc79f59dc46abdcc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/complete-tissue-atlas.png",
+      "sha256": "b5df62e236074152884613900a22d0f395d6db3bc811be44805577b11b973c88"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/cortical-osteon.10d",
+      "sha256": "4585c117bd35a37b8833dec53baa89cb752d01068290926ce6a704bd94429aa9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/cortical-osteon.png",
+      "sha256": "95e5e0d9ecce1674e8e1a98647440cddadb08d9b951de3a557f4ee54795492a9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/four-zone-enthesis.10d",
+      "sha256": "01de7d366fddde19ac393dc0fc1c42084a4acb6bbe3a7cef2a210c50880f0131"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/four-zone-enthesis.png",
+      "sha256": "88143c48df1d689ce3bc8d4e32c41a690d1fca3077999271707bd5699cc62692"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/hyaline-chondron.10d",
+      "sha256": "665f5c053acbe02e38553ea54b419808291a2dc29b42aa2d664685c40c91eccc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/hyaline-chondron.png",
+      "sha256": "12dd55db609d2ab6dedd1c047910d969db3eb6c8f421302d90d71127509cbc91"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/sarcomere.10d",
+      "sha256": "a0d19f8f0f116d32818455638566f512b727ae75b838bbe6df92200fc0895394"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/sarcomere.png",
+      "sha256": "c00489a5a74c302c8ccbc9df804f7bebda819d8fcf6b2ce8784cc60db89a07ba"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/triad.10d",
+      "sha256": "7a541ae113544fbe4e9927daca515d025d50838382030900c2f70ee339925a00"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/charts/triad.png",
+      "sha256": "fd887706addf93e5dbd04e42f6ca87d207d9b8f439324f6c7311b8780a44b4cb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/element.n3",
+      "sha256": "097c05adc3f9f86e4e079b1959ea2fa71b1bdac5ff3bf25799a963958f25bea5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/element.q42",
+      "sha256": "e861ed7d13c3672f327e44c3fafc655321dcd9b710cbfd128d41f4f53bf12736"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2.q42",
+      "sha256": "4f1e0c8e0a9cfa584d0031cb15b647f9acc896e393e975cc15b3c4a543bb1674"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/manifest.q42.yaml",
+      "sha256": "546ca015c88e3e3bc291a7ef79e9a15b999c68c44a6bf95605d828ecf2854dd0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/element.shacl.ttl",
+      "sha256": "b77f0eb6252fb5082d18b86f7cab28ce939bd07faaf020c2e6c182e7531a1b4d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/element.shex",
+      "sha256": "a2112e43f56d27cefc7298945f790285b99e41e6d38d9c7470c636227a618bbb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/element.rules.n3",
+      "sha256": "baaec76aff58baa9c73fa941f9eda971e584ef6244ede9c87464c4514ff6a25a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authorship.n3",
+      "sha256": "78c0ba57080706fcb54e056277ab8e30a1bac3abc9c39a7af6a81723213c466f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/native-semantic-replay.json",
+      "sha256": "3b09bd7a31159cbf0d19f4c595c55c9f2e6689c26139b2aa402026717e27fd00"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/diagnostics/transverse-osteon-and-trabecular-arch.json",
+      "sha256": "1d459ec774f64fdd945daeeef9ce4c848e6af4fb8f15ee6c1037a4da75e613d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/diagnostics/longitudinal-sarcomere-triad-and-enthesis-tidemark.json",
+      "sha256": "d15fd7386fd5894f558ccb8db09b0740964e9b700dd309991abedb1650a10465"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/diagnostics/axial-chondron-lacunar-capsule.json",
+      "sha256": "932a90db46e975bc936386ba1c658957928f2b329c9026d9a126b229052f8bdb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/osteon-bridge-normal.json",
+      "sha256": "296f54f28946a0843225226c9f9f6149e0fa31e6bc3729a504beb4fb31055aaa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/osteon/source.10d",
+      "sha256": "0ef9a6af9a21a7ef44ae84632a63bcea2e7db20c0741cac1891e1548431791b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/osteon/source.sdfb",
+      "sha256": "33298b0d9f6bcd68eacb6862b67f0b15d8b12e456214c86634b0fad027df49bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/trabecular-arch-registered-marrow-interface.json",
+      "sha256": "bb9cbec84b0a500c544a7b55c58e4d067dd82be271370b6f5799490df88402f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/marrow/source.10d",
+      "sha256": "b75a16cb01b6e0cf503ee92b639d948e833c2bf5faf87f3d3a6d2e526f45e4d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/marrow/source.sdfb",
+      "sha256": "6f20547ea1c0bbedd68b5bca704d7be2ba86310bad5c00b512eaf37e4357065d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/trabecular-arch-intact-marrow-tissue.json",
+      "sha256": "6a01c2215cada1d2d43798a5676fe2c1d0df5e707f378d1b47d78ba9108d67a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/marrow-intact/source.10d",
+      "sha256": "a7bfbe17bc5a9076f7661b62879df0a1bff541a33b966bbd29eb19f93b20d512"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/marrow-intact/source.sdfb",
+      "sha256": "70bdac3288fe8fa749a91dca61ce60fa7e5aa9db8b4e574b3317a8366da8eb02"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/axial-marrows-sinusoidal-blood-lumen.json",
+      "sha256": "6a01c2215cada1d2d43798a5676fe2c1d0df5e707f378d1b47d78ba9108d67a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/sinusoid/source.10d",
+      "sha256": "a7bfbe17bc5a9076f7661b62879df0a1bff541a33b966bbd29eb19f93b20d512"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/sinusoid/source.sdfb",
+      "sha256": "70bdac3288fe8fa749a91dca61ce60fa7e5aa9db8b4e574b3317a8366da8eb02"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/t-tubule-normal-patent-transverse-route.json",
+      "sha256": "57f2ebfbcf65351c6d82ea8c019d13397245dd3f56b9dade38ea31cec037a2b9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/triad/source.10d",
+      "sha256": "eea7441fd69e2603e4e6d617e7550ed42d9a9cbafc59a30621bd3293242de290"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/triad/source.sdfb",
+      "sha256": "918381b4e6507971a97a0e91bea1629a22abb136d559e8f5630cccd0ace53b1c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/first-terminal-cisterna-transverse.json",
+      "sha256": "2438a3ad15797173591ceacbfd7024ee1945bdc60e970ed658a27e2d698299b6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/first/source.10d",
+      "sha256": "d491ceffe6c301ecc2cbc1373e4ecec52bec5267db58140f505fbc9d20930042"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/first/source.sdfb",
+      "sha256": "fa7e3dbc34f25d9ebded9a5a35574a8d9f30d1de11cb846898483a9352e95433"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/second-terminal-cisterna-transverse.json",
+      "sha256": "8e454a07be60443ba7a0996edbe79aab56f115eeb029aa83488c29b43269e3bf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/second/source.10d",
+      "sha256": "f99124f3c16c96ded246e44c8692f4156ac24452f5004b975ff58b4d978ce636"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/second/source.sdfb",
+      "sha256": "7d62300b0a1a0f2d6ca29f0991819b0d10c94d1cea2995d695f669d6130fc5f8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/axial-chondron-intact-cell.json",
+      "sha256": "967a23d6e44fe51e072a6b0d8c2641c538addd29648720343f7bdf249c31590f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/chondron/source.10d",
+      "sha256": "1da3b02cf5e58fc2a3a35e89a81312411c8a84d28ee345315cfcb37f47870f5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/chondron/source.sdfb",
+      "sha256": "9610e9318916b7df1a77e5862422707f1bb4bd95fe1f33950ce1766bee8da12a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/sections/longitudinal-enthesis-tidemark-four-zones.json",
+      "sha256": "acb21704f9e336f5010aaf3824713b2192895644369d208ff0584ab27f0fc7b6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/enthesis/source.10d",
+      "sha256": "7d83a96c8a27f6252475d8b711c8151b044c499603a1749d2daab715ccb4f092"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/registered/enthesis/source.sdfb",
+      "sha256": "8243a4ed5ebb81aba0f3468b53a73836a652df685e32d01a57fbad31501137db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/physical-geometry-and-routes.json",
+      "sha256": "551a9c3218f43d328f87b672149abd3e80eac7a7997f51d029495e8aed6c63b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/physical-centroid-replay.json",
+      "sha256": "21d3ed83aabeb3abca21bd3f6bd1b934ea9c79bbe7862e1f5648ec5499c1e40d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/descriptor-registration.json",
+      "sha256": "e2807a5af885a5aa580d8b42ba8b1cc82d61b7fbc4cc2bb6d381f7f491d493d0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/native-rig-readback.json",
+      "sha256": "e6fbfb548fd1e6cc1722accfe1a79c7f9685d863e65e10e64370a0caf3551fad"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/registered-marrow-occupancy-and-cut-receipt.json",
+      "sha256": "36c129fa88e83caa1bb133b0b6f0b4fe7ab842912fae750e971f27c207f200d4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/verification/native-regional-history.json",
+      "sha256": "7f8daaf1eda0f4bb356a41b8d9c0bff38cf1af6e98e41f99a7f2662f3352c1e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/author.py",
+      "sha256": "a9e62e42a884e3050c0d925a2fe5c75bca53251a20c27d2508a50a694b076822"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/native.py",
+      "sha256": "3eb54fcc9ee8c2ce14131e9a6eb91121bbe9c6e0978c42cc2041a60fdb8a3a66"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/native_cap_replay.py",
+      "sha256": "1b49f250f0b31ff984ebdf70dd39b1d7445268d3d6b47fd558ada4233763c272"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/physical.py",
+      "sha256": "de3acaca576728479131ab15330a7ff19cf8217db55fb7451760f423704d6059"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/release.py",
+      "sha256": "3c78e02444c63e19be10e5ca80c25b6aba7aa35d5960fae1fcacc4d9b0104de7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/sections.py",
+      "sha256": "24ae860252d6976de533539d76124df893b0130aea5d8bd6f47bdfd7d9d7ac95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/semantics.py",
+      "sha256": "9798b868acfe1b7c360bcbe1ab4f14a8c532ca349d9c343e20f1180826941c15"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/signed_graph.py",
+      "sha256": "cb2f351a87e07f802922e980fd25b30318e499e3d29f190ffdc1d0875fa7da99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/specimens.py",
+      "sha256": "79f0210fb26c0b36fb9a65936fd90a2187f4ecc8d849725624622892a6825e31"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/topology.py",
+      "sha256": "0ea5d71fcacb81be89ce2110c67bcfda24b25027e9ae52599cee82bc444d2789"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/views.py",
+      "sha256": "2b7165039b4e89d3a498f54678f21efdfc88ba9d9ffe1a06d24083bc1409096d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/cuts-c.vibe",
+      "sha256": "a5b8dc7a967da3c7055a01a9d11f176a522aaf481b133ec58231ea9392d2749d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/interstitial-optical-d.vibe",
+      "sha256": "4cf6d2985f15671cc69e226d74bcc0e9679a9a9d4b73a61e4c6a531b3ec442bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-chondron-b.vibe",
+      "sha256": "1153234589f95a957ba944d037c135469bd6f46329adb6f1a254ef429bdf566e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-enthesis-b.vibe",
+      "sha256": "9fcc5781b02b7dfc8e441f4d5ff60f8ee73ec16901533f37970caf741b76e907"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-first-c.vibe",
+      "sha256": "183837388f4b139c58f20e83e5efa5bccca6b8b1355bc3b46aae5482844ae5a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-marrow-c.vibe",
+      "sha256": "a1bf9b31d977f54ea19c5d623ef6b8e20f6a523d5825a7b19a4be0a1d2ff202c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-marrow-intact-c.vibe",
+      "sha256": "4d4074a31bd5fc3f66c64571c97b1e70c7a53f54df03b41e05d883e7d9d761ec"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-osteon-b.vibe",
+      "sha256": "5823e1d42bb2ee28e7630000350ec0ec002455e69e4c0cee9790ad6b80f9f3b2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-second-b.vibe",
+      "sha256": "e19a1eb38f29cd19944fc987d661be358607df6b50c70c55aa96bbcf3119784e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-sinusoid-c.vibe",
+      "sha256": "4d4074a31bd5fc3f66c64571c97b1e70c7a53f54df03b41e05d883e7d9d761ec"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/local-triad-c.vibe",
+      "sha256": "92d9e247fb34df3a4af313cb05ea222352a2f43feb089fc79c202468bfc955a6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/tissue-structural-multitissue-r3/canonical-release/export/authoring/mounted-field-c.vibe",
+      "sha256": "2cb4170d064669401df07f585a43833c718d7db5dec72e8a31f4235143d7f9c6"
+    }
+  ]
+}

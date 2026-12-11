@@ -1,0 +1,9 @@
+{
+  "job": "TISSUE-STRUCTURAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-cortical-osteon-cancellous-trabeculae-hyaline-cartilage-chondron-striated-sarcomere-triad-and-four-zone-fibrocartilaginous-enthesis-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Registered multiscale adult structural microanatomy with six independently calibrated specimens. Two connected osteonal canal classes retain six cellular osteocyte lacunae. Oblique trabecular plates flank a cancellous marrow arch with retained hematopoietic stroma and a distinct sinusoidal blood compartment. The chondron has a chondrocyte, surrounding PCM and hyaline matrix. The myofilament pattern has two Z discs and a graded thick-filament A-region adjacent to I-regions. The triad inset registers to the sarcomere A/I junction, and the four-zone tendon insertion retains its tidemark between the fibrocartilage zones.",
+  "openScope": "Synthetic education and microscopy reconstruction with separate chart scales. Small display seams preserve separate tissue constituents. The bone canal terminal seals and finite vessel profiles mark the anatomical sample limits. The T-tubule is patent to its extracellular crop boundary and separate from both internal SR cisternae. The 56 whole chart field resolves coarse specimen occupancy. Exact 48 regional and refined native fields govern microanatomical picking. Exposed interstrut marrow is a tissue-occupied teaching dissection with retained native intact counterpart. Clinical interpretation, material calibration, and patient transfer are held.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-structural-multitissue-r3"
+}
